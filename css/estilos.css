@@ -1,0 +1,563 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+background-color: #120475;
+}
+
+header {
+    background-color: #7fa8bc;
+    height: 90px;
+}
+
+nav {
+    padding-top: 30px;
+}
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+nav ul li a:link,
+nav ul li a:visited {
+    color: black;
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+.inicio {
+    background-color: #120475;
+    color: white;
+    text-align: center;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.inicio h1 {
+    font-size: 48px;
+}
+
+.inicio h2 {
+    font-size: 30px;
+    padding-top: 12px;
+}
+
+.inicio p {
+    font-size: 35px; 
+    padding-top: 25px;
+    font-variant-numeric: tabular-nums; 
+    letter-spacing: 2px;
+}
+
+.registro {
+    background-color: #7fa8bc;
+    text-align: center;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.registro a:link,
+.registro a:visited {
+    color: white;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+.registro a:hover{
+    color: black;
+}
+
+.convocatoria {
+    background-color: #120475;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.imagen h2 { 
+    background-color: #777573;
+    color: #ffffff;
+    font-size: 28px;
+    text-align: center;
+    padding: 8px 20px;
+    text-decoration: none;
+}
+
+.imagen img {
+    width: 330px;
+    height: 230px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+.texto {
+    width: 430px;
+    text-align: center;
+}
+
+.texto p {
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    padding: 15px 25px;
+}
+
+.texto a:link,
+.texto a:visited {
+    background-color: #0148af;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 35px;
+    margin-top: 10px;
+}
+
+.texto a:hover{
+    text-decoration: underline;
+}
+
+.informacion {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.tituloinfo {
+    width: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tituloinfo h2 {
+    color: black;
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+
+}
+
+.parrafosinfo {
+    width: 650px;
+    text-align: center;
+    color: black;
+    font-size: 16px;
+}
+
+.parrafosinfo p {
+    padding-bottom: 30px;
+}
+
+.segundainfo {
+    background-color: #120475;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.texto2{
+    background-color: white;
+    color: black;
+    width: 420px;
+    text-align: center;
+    padding: 20px 25px;
+    font-size: 16px;
+}
+
+.boton{
+    background-color: #004aad;
+    width: 330px;
+    height: 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boton a:link,
+.boton a:visited {
+    color: white;
+    font-size: 32px;
+    text-align: center;
+    text-decoration: none;
+}
+.boton:hover{
+    text-decoration: underline;
+    color: #ffffff;
+}
+.logos {
+    background-color: white;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+
+.logos img {
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 25px;
+    width: 100%;
+
+}
+
+footer {
+    background-color: #78a1b5;
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 160px;
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 35px;
+}
+
+footer h2 {
+    font-size: 28px;
+}
+footer p {
+    font-size: 18px;
+}
+footer p a:link, footer p a:visited{
+   text-decoration: none;
+    color: white;
+}
+footer p a:hover{
+    text-decoration: underline;
+}
+
+
+.inicio2 {
+    background-color: #120475;
+    color: white;
+    padding-top: 55px;
+    padding-bottom: 75px;
+}
+
+.inicio2 h1 {
+    text-align: center;
+    font-size: 54px;
+}
+
+.inicio2 h2 {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 400;
+    padding-top: 25px;
+}
+
+.columnas {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    padding-top: 70px;
+}
+
+.pasos {
+    width: 275px;
+}
+
+.titulo2 {
+    background-color: #7fa8bc;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.titulo2 h3 {
+    color: #1d1d1d;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: center;
+}
+
+
+.caja {
+    background-color: white;
+    color: #1d1d1d;
+    height: 250px;
+    padding: 25px 20px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.caja ul{
+    text-align: left;
+}
+
+.caja ul {
+    padding-left: 20px;
+    list-style: none;
+}
+
+.caja ul li {
+    margin-bottom: 10px;
+}
+
+.segundainfo2 {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+.plazo {
+    background-color: #737373;
+    color: white;
+    width: 440px;
+    height: 170px;
+    text-align: center;
+    padding: 25px;
+}
+.plazo h3 {
+    font-size: 28px;
+    padding-bottom: 25px;
+}
+
+.plazo p {
+    font-size: 17px;
+}
+.infogeneral{
+    background-color: #004aac;
+    width: 330px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.infogeneral a:link,
+.infogeneral a:visited {
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 28px;
+}
+
+.infogeneral a:hover {
+    text-decoration: underline;
+}
+
+.inicio3{
+     background-color: #120475;
+    color: white;
+    text-align: center;
+    padding-top: 45px;
+    padding-bottom: 70px;
+}
+
+.inicio3 h1 {
+    text-align: center;
+    font-size: 54px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.doscolumnas {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 55px;
+}
+
+.artuno {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.artuno h2 {
+    font-size: 25px !important;
+    padding-top: 20px;
+     color: white;
+      text-align: center;
+}
+.artuno p{
+    color: white;
+    font-size: 19px;
+    text-align: center;
+}
+
+.publicaciones {
+    background-color: #737373;
+    color: white;
+    width: 200px;
+    padding: 15px 10px;
+    text-align: center;
+    margin-top: 20px; 
+    margin-left: 40px;
+}
+
+.publicaciones p {
+    font-size: 20px;
+}
+
+.publicaciones a:link, .publicaciones a:visited{
+    text-decoration: none;
+}
+.publicaciones a:hover{
+    text-decoration: underline;
+    color: #ffffff;
+}
+.artdos{
+    background-color: white;
+    color: #1d1d1d;
+    padding: 18px 30px;
+    width: 650px;
+    height: 650px;
+    font-size: 16px;
+
+}
+.artdos p {
+    text-align: center;
+    font-size: 20px;
+    padding-bottom: 35px;
+}
+.temas {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    width: 440px;
+    height: 300px;
+    text-align: center;
+    padding: 25px;
+    gap: 100px;
+}
+.temas h3 {
+    font-size: 28px;
+    font-weight: 400;
+    padding-bottom: 25px;
+}
+
+.temas p {
+    font-size: 17px;
+}
+
+
+@media (max-width: 992px){
+
+    nav ul li a{
+    font-size: 20px !important;
+}
+
+.convocatoria{
+    gap:50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.informacion{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.segundainfo{
+    gap: 50px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+footer{
+    gap: 60px;
+}
+.inicio3 h1{
+    font-size: 40px;
+}
+
+.doscolumnas{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.segundainfo2{
+    display: flex;
+    flex-wrap: wrap;
+}
+.columnas{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+}
+
+
+
+
+@media (max-width: 768px){
+
+header{
+    height: 60px;
+}
+
+nav ul li a{
+    font-size: 15px !important;
+}
+.inicio h1 {
+    font-size: 35px;
+}
+.inicio h2{
+    font-size: 25px;
+}
+.convocatoria{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.segundainfo{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+footer{
+    gap: 60px;
+}
+footer h2{
+    font-size: 15px !important;
+}
+footer p{
+    font-size: 13px !important;
+}
+
+.informacion{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.parrafosinfo{
+    padding: 0 30px;
+}
+
+
+.inicio3 h1{
+    font-size: 40px;
+}
+
+.doscolumnas{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.segundainfo2{
+    display: flex;
+    flex-wrap: wrap;
+}
+.artdos{
+    height: 760px;
+}
+.plazo{
+    width: 350px;
+}
+
+}
